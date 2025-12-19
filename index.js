@@ -7,13 +7,13 @@ const cors = require('cors');
 
 
 app.use(cors({
-  origin: 'http://localhost:5173', // Vite dev server port
+  origin: 'http://localhost:5174',
   methods: ['GET','POST','PUT','DELETE'],
   credentials: true,
 }));
 app.use(express.json());
 app.use('/api/courses', courseRoutes);
-app.use(express.json());
+
 
 connectDB();
 app.get('/', (req, res) => {
